@@ -3,3 +3,8 @@ node_modules
 .DS_Store
 package-lock.json
 package-lock.json
+
+# Laufzeitdaten / Zugangsdaten nicht versionieren
+event.db
+test.http
+geheim/
